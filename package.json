@@ -1,0 +1,7 @@
+{
+  "name": "nexora-panel",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "dependencies": { "bcryptjs": "^2.4.3", "mysql2": "^3.11.0" }
+}
